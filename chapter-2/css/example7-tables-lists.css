@@ -1,0 +1,33 @@
+table , th , td {
+  border: 1px solid black;
+}
+
+table {
+  border-collapse: collapse;
+  width: 500px;
+}
+
+th {
+  height: 70px;
+}
+
+td {
+  text-align: center;
+}
+
+thead{
+  background-color: lightcoral;
+}
+
+tbody tr:nth-child(even){
+  background-color: #f2f2f2;
+}
+
+tbody tr:nth-child(odd){
+  background-color: #333;
+  color: white;
+}
+
+tbody tr:hover {
+  background-color: lightskyblue;
+}

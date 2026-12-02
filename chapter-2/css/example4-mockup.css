@@ -1,0 +1,80 @@
+body {
+  background-color: lightseagreen;
+}
+
+.container {
+  border: 5px solid black;
+  width: 68%;
+}
+
+.conteiner-fluid {
+  border: 1px solid black;
+  width: 95%;
+}
+
+.aueb-text {
+  font-family: 'Times New Roman', 'Times New Roman', Times, serif;
+  font-size: 1.2rem; /* otan bazoume rem -> thn grammatoseira x1.2 */
+  font-weight: 400;
+  color: yellowgreen;
+}
+
+/* Backround colors */
+.bg-primary {
+  background-color: blue;
+}
+
+.bg-dark {
+  background-color: black;
+}
+
+.bg-aquamarine {
+  background-color: aquamarine;
+}
+
+/* Font colors*/
+.text-white {
+  color: white;
+}
+
+/* Image styling */
+.icon-small {
+  width: 150px;
+  height: auto;
+}
+
+/* List styling*/
+.course-text {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: beige;
+}
+
+/* Selectors*/
+ul > :first-child {
+  background-color: yellow;
+  font-weight: bold;
+}
+
+ul > :nth-child(3) {
+  background-color: orange;
+  font-weight: bolder;
+}
+
+ul > :nth-child(odd) {
+  text-decoration: underline;
+}
+
+ul > :nth-child(even){
+  text-decoration: line-through;
+}
+
+.container > h2:first-of-type {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.container > p:nth-of-type(2){
+  font-size: 2rem;
+}

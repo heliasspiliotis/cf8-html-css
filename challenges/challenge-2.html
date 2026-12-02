@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Challenge-2</title>
+</head>
+<body>
+<h1>
+  Φόρμα Πληρωμής
+</h1>
+<p>Τα υποχρεωτικά πεδία θα ακολουθούνται από <abbr title="Required field" style="color: red;">*</abbr></p>
+  <form>
+    <h2>
+      Προσωπικά Στοιχεία
+    </h2>
+    <fieldset style="width:120px;">
+      <legend>Title </legend>
+       <div>
+         <input type="radio" name="gender" id="male" value="Male" checked>
+         <label for="gender">Mr.</label>
+         <br>
+         <input type="radio" name="gender" id="female" value="Female" checked>
+         <label for="gender">Mrs.</label>
+         <br>
+         <input type="radio" name="gender" id="none" value="None" checked>
+         <label for="gender">Dr.</label>
+       </div>
+    </fieldset>
+    <div>
+      <label for="username">Name: <abbr title="Required field" style="color: red;">*</abbr></label>
+      <input type="text" name="username" id="username">
+    </div>
+   <div>
+      <label for="login">Login-email:<abbr title="Required field" style="color: red;">*</abbr></label>
+      <input type="login" name="login" id="login">
+    </div>
+    <div>
+      <label for="password">Password:<abbr title="Required field" style="color: red;">*</abbr></label>
+      <input type="text" name="password" id="password">
+    </div>
+   <h2>
+    Πληροφορίες Πληρωμής
+   </h2>
+    <div>
+      <label for="card"></label>
+      <select name="card" id="card">
+        <option value="visa">VISA</option>
+        <option value="mastercard">Masterdcard</option>
+        <option value="americanExp">American Express</option>
+      </select>
+    </div>
+    <div>
+      <label for="cardnumber">Card Number:<abbr title="Required field" style="color: red;">*</abbr></label>
+      <input type="text" name="cardnumber" id="cardnumber">
+    </div>
+    <div>
+      <label for="expdate">Expiration Date: <abbr title="Required field" style="color: red;">*</abbr></label>
+      <input type="date" name="expdate" id="expdate">
+    </div>
+    <div>
+      <input type="submit" value="Αποστολή Πληρωμής">
+    </div>
+  </form>
+</body>
+</html>

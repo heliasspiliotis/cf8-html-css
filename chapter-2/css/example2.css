@@ -1,0 +1,73 @@
+body {
+  background-color: lightgrey;
+}
+
+p, li {
+  color: orange;
+  background-color: blueviolet;
+}
+
+li {
+  list-style-type: square;
+}
+
+.aueb-text {
+  color: black;
+  background-color: aqua;
+}
+
+.aueb-logo {
+  width: 800px;
+}
+
+img.aueb-logo {
+  border: 10px solid yellow;
+  height: auto;
+}
+
+p.aueb-logo{
+  border: 10px solid black;
+}
+
+#auebText {
+  border: 5px solid brown;
+}
+
+ul > li {
+  color: orangered;
+}
+
+ul strong {
+  background-color: aqua;
+}
+
+ul em {
+  background-color: beige;
+}
+
+ul {
+  background-color: brown;
+}
+
+a:link {
+  text-decoration: none;
+  color: black;
+}
+
+a:visited {
+  color: blueviolet;
+}
+
+a:focus {
+  outline: none;
+  background-color: red; 
+}
+
+a:hover {
+  background-color: green;
+}
+
+a:active {
+  background-color: orange;
+  color: whitesmoke;
+}
