@@ -1,0 +1,42 @@
+body{
+  background-color: white;
+}
+
+.h1-text{
+  color: royalblue;
+}
+
+.h1-text-formation{
+  font-family:'Times New Roman', Times, serif;
+  font-weight: bolder;
+}
+
+.border{
+  border-bottom: 1px solid royalblue;
+}
+
+
+.text-color{
+  color: gray;
+}
+
+.text-font-sans{
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.text-color-bg{
+  color: black;
+}
+
+.text-color-org{
+  color: orangered;
+}
+
+.container{
+  border: 10px solid purple;
+  width: 30%;
+}
+
+.bg-lighpink{
+  background-color: lightpink;
+}
