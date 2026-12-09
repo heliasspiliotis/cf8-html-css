@@ -1,0 +1,82 @@
+body{
+  background-color: #1f1f1c;
+  font-family: Arial, Helvetica, sans-serif;
+}
+form{
+  text-align: center;
+  color: black;
+  background-color: white;
+  width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #E0CD26;
+  border: 5px solid #E0CD26;
+}
+
+img{
+  width: 80%;
+  height: auto;
+}
+
+input[type="email"],
+input[type="password"],
+select,
+textarea{
+  width: 85%;
+  margin-top: 5px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  background-color: lightgray;
+  border-radius: 4px;
+  padding: 8px;
+  color: black;
+}
+input::placeholder{
+  color: darkslategrey;  
+}
+
+legend{
+  font-size: 50px;
+  font-weight: bold;
+}
+fieldset{
+  border: none;
+}
+
+input[type="submit"]{
+  width: 90%;
+  background-color: #E0CD26;
+  color: black;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  padding: 15px;
+  font-size: 20px;
+}
+
+a:link{
+  color: #1f1f1c;
+}
+a:visited{
+  color: #E0CD26;
+}
+a:hover{
+  color: #1f1f1c;
+  font-weight: bold;
+}
+
+.lost-pass{
+  margin-top: 20px;
+  margin-bottom: 20px;
+  font-size: 20px;
+}
+
+p{
+  text-align: center;
+  color: white;
+}
+
+p > a:hover{
+  color: white;
+}

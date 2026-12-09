@@ -1,0 +1,22 @@
+
+/* .header{
+  border: 1px solid black;
+  height: 200px;
+  background-color: lightblue;
+} */
+/* 
+.aueb-img > img{
+  height: calc(90vh - 200px);
+  width: auto;
+} */
+
+header{
+  border: 1px solid black;
+  height: 200px;
+  background-color: lightblue;
+}
+
+main > img {
+  height: calc(90vh - 200px);
+  width: 99vw;
+}
