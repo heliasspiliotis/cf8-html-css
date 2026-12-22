@@ -1,0 +1,30 @@
+.container{
+  width: 90%;
+  margin-left: auto;
+  margin-right: auto;
+  border: 1px solid black;
+  border-radius: 10px;
+  height: 10vh;
+  display: flex;
+  /* flex-wrap: wrap; */
+  /* flex-flow: row wrap; */
+}
+
+.flex-item1 {
+  background-color: aqua;
+  flex: 0 0 100px;
+}
+
+.flex-item2 {
+  background-color: blueviolet;
+  /* flex: 0 0 500px; */
+  flex: 1 0 500px;
+}
+
+.flex-item3 {
+  background-color: blanchedalmond;
+  /* flex: 0 0 1000px; */
+  flex: 0 1 1000px;
+}
+
+/* flex: flex-grow, flex-shrink, flex-basis */
