@@ -6,7 +6,19 @@
   margin-right: auto;
   display: flex;
   /* Οριζόντια στοίχιση */
-  justify-content: center;
+  /* justify-content: center; */
+  /* justify-content: end; */
+  /* justify-content: start;*/
+  /* justify-content: space-around; */
+  /* justify-content: space-between; */
+  justify-content: space-evenly;
+
+  /* Κατακόρυφη στοίχιση */
+  /* align-items: start; */
+  /* align-items: end; */
+  align-items: center;
+  /* For stretch not height to childs */
+  /* align-items: stretch; */
 }
 
 div[class^="box"] {
@@ -14,5 +26,4 @@ div[class^="box"] {
   height: 200px;
   background-color: lightblue;
   border: 1px solid black;
-  margin: 5px 0;
 }
