@@ -1,0 +1,111 @@
+:root {
+  --navy: #002e94;
+  --wedding: #FFE7CC;
+  --beige: #E1CEB5;
+  --grey: #36383F;
+}
+
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html{
+  scroll-behavior: smooth;
+}
+
+body{
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+header{
+  /* flex: 25%; */
+}
+
+main {
+  /* flex: 75%; */
+  height: 100vh;
+  overflow: auto;
+}
+
+/* Displays */
+.d-flex{
+  display: flex;
+}
+.flex-row{
+  flex-direction: row;
+}
+.d-block{
+  display: block;
+}
+.d-grid{
+  display: grid;
+  grid-template-columns: 25% 75%;
+}
+
+/* Colors */
+.bg-navy{
+  background-color: var(--navy);
+}
+.bg-grey{
+  background-color: var(--grey);
+}
+.text-wedding{
+  color: var(--wedding);
+}
+.bg-beige{
+  background-color: var(--beige);
+}
+
+/* Margins and Paddings */
+.p-1{
+  padding: 1rem;
+}
+.mb-50{
+  margin-bottom: 50px;
+}
+.mt-1{
+  margin-top: 1rem;
+}
+.ms-1{
+  margin-left: 1rem;
+}
+.mb-1{
+  margin-bottom: 1rem;
+}
+
+/* Fonts and Text */
+.text-none{
+  text-decoration: none;
+}
+.link-hover-blue:hover{
+  background-color: blue;
+}
+.text-center{
+  text-align: center;
+}
+
+/* Images */
+.banner-image{
+  width: 300px;
+  height: auto;
+  border-radius: 10%;
+
+}
+
+@media (max-width: 992px){
+  .flex-row{
+    flex-direction: column;
+  }
+  .d-grid{
+    grid-template-columns: 100%;
+  }
+  header{
+    position: fixed;
+    width: 100%;
+  }
+}
+
+
+
