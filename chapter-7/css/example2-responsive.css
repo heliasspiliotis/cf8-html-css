@@ -1,0 +1,32 @@
+/* Large */
+@media (min-width: 992px) and (max-width: 1200px){
+  body{
+    background-color: greenyellow;
+  }
+}
+
+/* Extra Large */
+@media (min-width: 1200px) and (max-width: 1400px){
+  body{
+    background-color: red;
+  }
+}
+
+/* Extra extra Large */
+@media (min-width: 1200px) and (max-width: 1400px){
+  body {
+    background-color: blue;
+  }
+}
+/* xx Large */
+@media (min-width: 1401px){
+  body {
+    background-color: blue;
+  }
+}
+/* xx small */
+@media (max-width: 991px){
+  body {
+    background-color: yellow;
+  }
+}
