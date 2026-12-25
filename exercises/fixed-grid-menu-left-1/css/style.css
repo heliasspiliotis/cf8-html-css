@@ -44,6 +44,32 @@ main {
   grid-template-columns: 25% 75%;
 }
 
+/* Bars and X Styling */
+.side-menu:checked ~ label > .humb{
+  display: none;
+}
+.side-menu:checked ~ label > .humb-x{
+  display: block;
+}
+.side-menu:checked ~ nav {
+  display: block;
+}
+.humb{
+  position: absolute;
+  top: 3rem;
+  right: 2rem;
+  display: none;
+}
+.humb-x{
+  position: absolute;
+  top: 3rem;
+  right: 2rem;
+  display: none;
+}
+.side-menu{
+  display: none;
+}
+
 /* Colors */
 .bg-navy{
   background-color: var(--navy);
@@ -104,6 +130,12 @@ main {
   header{
     position: fixed;
     width: 100%;
+  }
+  .humb{
+    display: block;
+  }
+  nav {
+    display: none;
   }
 }
 
