@@ -2,6 +2,7 @@
   --navy: #002e94;
   --wedding: #FFE7CC;
   --beige: #E1CEB5;
+  --grey: #36383F;
 }
 
 *{
@@ -20,23 +21,38 @@ header{
 
 main {
   flex: 75%;
+  height: 100vh;
+  overflow: auto;
 }
 
 /* Displays */
 .d-flex{
   display: flex;
 }
-
 .flex-row{
   flex-direction: row;
+}
+.d-block{
+  display: block;
 }
 
 /* Colors */
 .bg-navy{
   background-color: var(--navy);
 }
-
+.bg-grey{
+  background-color: var(--grey);
+}
 .text-wedding{
   color: var(--wedding);
 }
 
+/* Margins and Paddings */
+.p-1{
+  padding: 1rem;
+}
+
+/* Fonts and Text */
+.text-none{
+  text-decoration: none;
+}
